@@ -1,0 +1,36 @@
+body {
+    background-color: aquamarine;
+    font-family: arial;
+}
+title {
+    color: green;
+    text-align: center;
+
+}
+
+.text {
+    color: goldenrod;
+    font-size: 18px;
+    text-align: centre;
+
+}
+.box {
+    border: 2px soild black;
+    padding: 20px;
+    margin: 30px;
+    background-color: cornflowerblue;
+
+}
+
+button {
+        background-color: brown
+        color: blue ;
+        padding : 10px ;
+        border:none;
+
+}
+
+button :hover{
+    background-color: purple;
+
+}
